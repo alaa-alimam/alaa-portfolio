@@ -10,7 +10,7 @@ export const portfolioData = {
     linkedin: "https://www.linkedin.com/in/alaa-alimam/",
     github: "https://github.com/alaa-alimam",
 
-    cv: "https://drive.google.com/file/d/1n9xoyoxVHP6pzEmXGvchn7bi0eRPhuM7/view?usp=drive_link",
+    cv: "https://drive.google.com/file/d/1X2Xkcrivn74A8hdGqmMK8fLBqamGFijH/view?usp=sharing",
 
     profileImage: "/assets/profile/profile.png",
 
